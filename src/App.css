@@ -1,0 +1,92 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background-color: #efe7ef;
+  border-bottom: 8px;
+  padding: 3rem;
+  margin-top: 6rem;
+}
+
+.heading_text {
+  font-size: 15px !important;
+  font-weight: 400;
+}
+
+.card_text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h3.total_amount_heading {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.heading_two {
+  padding-top: 5px;
+}
+
+.right {
+  display: flex;
+  justify-content: end;
+  padding: 15px;
+  cursor: pointer;
+}
+
+.total_amount_card {
+  height: 437px;
+  background-color: #D6FF58;
+  border-radius: 27px;
+}
+
+
+
+.total_amount_para {
+  text-align: center;
+  font-size: 18px;
+  padding-top: 15px;
+  color: #4b4b4b;
+}
+
+.input_area {
+  margin-top: 40px;
+}
+
+.input_field {
+  margin-top: 30px;
+  width: 445px;
+}
+
+#outlined-basic {
+  width: 410px;
+}
+
+.button_collection {
+  margin-top: 61px;
+  margin-bottom: 1rem;
+}
+
+.btn_one {
+  background-color: #F2F2F2 !important;
+  width: 200px;
+  height: 75px;
+  color: black !important;
+  font-size: 20px !important;
+  font-weight: 600;
+}
+
+
+.btn_two {
+  background-color: #F2F2F2 !important;
+  width: 200px;
+  height: 75px;
+  color: black !important;
+  font-size: 20px !important;
+  font-weight: 600;
+}
